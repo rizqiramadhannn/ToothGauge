@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>ToothGauge</title>
+  <defs>
+    <linearGradient id="tile" x2="0.95" y2="1">
+      <stop stop-color="#253E5B"/>
+      <stop offset="0.52" stop-color="#1A2F4B"/>
+      <stop offset="1" stop-color="#131E35"/>
+    </linearGradient>
+    <linearGradient id="charge" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#D7FFB7"/>
+      <stop offset="0.55" stop-color="#9DF5B7"/>
+      <stop offset="1" stop-color="#66DCB8"/>
+    </linearGradient>
+  </defs>
+  <rect x="82" y="82" width="860" height="860" rx="197" fill="url(#tile)"/>
+  <rect x="85" y="85" width="854" height="854" rx="194" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="6"/>
+  <rect x="419" y="208" width="186" height="79" rx="39.5" fill="#B8F9B6"/>
+  <rect x="309" y="278" width="406" height="523" rx="84" fill="url(#charge)"/>
+  <path d="M427 447 602 625 503 713V373l99 89-175 176" fill="none" stroke="#1B3447" stroke-width="41" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
